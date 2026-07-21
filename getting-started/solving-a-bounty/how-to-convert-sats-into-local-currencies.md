@@ -84,3 +84,51 @@ Once the crypto sell order is complete, the funds will be available in your cash
 | <ol start="6"><li>Select <strong>Review.</strong></li></ol>                                                    | <ol start="6"><li>Select <strong>Cash out now</strong> to complete your transfer.</li></ol>                                            |
 | <ol start="7"><li>Select <strong>Withdraw cash</strong> to complete your transfer.</li></ol>                   |                                                                                                                                        |
 
+
+***
+
+## <mark style="background-color:green;">**Part (4):**</mark>** Mexico — converting sats to Mexican Pesos (MXN)**
+
+***
+
+This section is Mexico-specific. General Coinbase Lightning → cash-out steps above still apply; use **MXN** as your local currency where the UI offers a currency choice.
+
+### 4a. Prerequisites (Mexico)
+
+1. A Coinbase account that supports your country/region (availability can change — check Coinbase’s help for Mexico).
+2. Identity verification completed if Coinbase requires it before fiat cash-out.
+3. A Mexican bank account (CLABE) or supported withdrawal method linked for MXN, **or** another MXN on-ramp/off-ramp you already use (Bitso, etc.).
+
+{% hint style="warning" %}
+Exchange availability, fees, and banking rails change. Always confirm the current Coinbase / local-exchange UI and Mexican banking requirements before large transfers.
+{% endhint %}
+
+### 4b. Recommended flow: Lightning Bounties → Coinbase (LN) → MXN
+
+1. **Withdraw sats from Lightning Bounties** into Coinbase using a **Lightning invoice** (Parts 1–2 above).
+2. On Coinbase, **Sell BTC** into your **MXN cash balance** (Part 3a — choose MXN / local currency when available).
+3. **Cash out** MXN to your linked Mexican bank account (Part 3b — select MXN balance and bank destination).
+
+### 4c. Alternative Mexico rails (examples)
+
+| Option | Notes |
+|--------|--------|
+| Coinbase → bank (MXN) | Simple if Coinbase supports MXN cash-out in your account |
+| LN → Bitso / other MX exchanges | Often popular in Mexico for MXN; create LN invoice in that app, withdraw from LB, then sell for MXN and withdraw to CLABE |
+| P2P MXN markets | Higher risk — only use reputable platforms and small test amounts first |
+
+### 4d. Bonus: spend sats without converting to fiat
+
+You do not always need MXN. Examples of staying in bitcoin / Lightning:
+
+- Pay merchants that accept Lightning (tips, online shops, travel where accepted)
+- Stack sats for savings instead of immediate cash-out
+- Zap / tip open-source work (including more Lightning Bounties activity)
+- Move sats between Lightning wallets (Phoenix, Breez, Wallet of Satoshi, etc.) for day-to-day spend
+
+Helpful links:
+
+- [Use Lightning Network](https://uselightning.network/)
+- [Lightning Bounties withdraw docs](withdraw-funds.md)
+- [What is a satoshi?](https://www.investopedia.com/terms/s/satoshi.asp)
+
